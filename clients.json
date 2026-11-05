@@ -6938,6 +6938,28 @@
     "name": "Custombilt Projects Limited",
     "shift": "Morning",
     "status": "New",
+    "apps": [
+      "No App Requirements"
+    ],
+    "instructions": "No Client Instructions",
+    "preinstalled": [
+      "GoTeam Standard Tools (Teramind Stealth)"
+    ],
+    "tags": [],
+    "locked": false,
+    "starred": false,
+    "lastEditedBy": "Christian Esaga",
+    "lastEditedAt": "2026-11-05 11:52",
+    "deleted": false,
+    "deletedBy": "",
+    "deletedAt": "",
+    "deletedReason": ""
+  },
+  {
+    "id": "r3uu4bhsoaho",
+    "name": "AXIS GLOBAL ENTERPRISES AND ASI SECURITY",
+    "shift": "Night",
+    "status": "Active",
     "tags": [],
     "apps": [
       "No App Requirements"
@@ -6949,7 +6971,7 @@
     "locked": false,
     "starred": false,
     "lastEditedBy": "Christian Esaga",
-    "lastEditedAt": "2026-11-05 11:52",
+    "lastEditedAt": "2026-11-05 11:59",
     "deleted": false,
     "deletedBy": "",
     "deletedAt": "",
