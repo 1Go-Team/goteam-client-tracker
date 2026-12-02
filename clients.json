@@ -5482,7 +5482,6 @@
     "name": "Compliant Cleaning Supplies & Systems",
     "shift": "Morning",
     "status": "Active",
-    "tags": [],
     "apps": [
       "Windows App"
     ],
@@ -5490,6 +5489,7 @@
     "preinstalled": [
       "GoTeam Standard Tools (Teramind Stealth)"
     ],
+    "tags": [],
     "locked": false,
     "starred": false,
     "lastEditedBy": "Christian Esaga",
@@ -6972,6 +6972,26 @@
     "starred": false,
     "lastEditedBy": "Christian Esaga",
     "lastEditedAt": "2026-11-05 11:59",
+    "deleted": false,
+    "deletedBy": "",
+    "deletedAt": "",
+    "deletedReason": ""
+  },
+  {
+    "id": "dqllvm4062y8",
+    "name": "Gateway Mavrix Insurance Services",
+    "shift": "Night",
+    "status": "Active",
+    "tags": [],
+    "apps": [],
+    "instructions": "",
+    "preinstalled": [
+      "GoTeam Standard Tools (Teramind Stealth)"
+    ],
+    "locked": false,
+    "starred": false,
+    "lastEditedBy": "Christian Esaga",
+    "lastEditedAt": "2026-12-03 06:56",
     "deleted": false,
     "deletedBy": "",
     "deletedAt": "",
